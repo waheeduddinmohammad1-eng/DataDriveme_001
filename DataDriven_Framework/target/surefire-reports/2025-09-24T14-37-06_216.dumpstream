@@ -1,0 +1,5 @@
+# Created at 2025-09-24T14:37:06.384
+Boot Manifest-JAR contains absolute paths in classpath 'D:\LiveProject_10OClock\DataDriven_Framework\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
